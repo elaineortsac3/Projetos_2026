@@ -1,4 +1,4 @@
-# Agente determinístico de tratamento de vendas Porsche
+# Agente de tratamento de vendas Porsche
 
 Este pacote transforma arquivos XLSX compatíveis com o schema fornecido sem usar IA. As regras foram convertidas para funções Python e para o arquivo configurável `schema_rules.json`.
 
